@@ -1,0 +1,3 @@
+# Installed into /opt/semaphore/apps/ansible/<version>/venv
+proxmoxer
+requests
