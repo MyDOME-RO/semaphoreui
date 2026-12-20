@@ -1,4 +1,4 @@
-ARG SEMAPHORE_VERSION=v2.20.23
+ARG SEMAPHORE_VERSION=v2.20.26
 FROM semaphoreui/semaphore:${SEMAPHORE_VERSION}
 
 # Python libraries for Ansible modules that run on the Semaphore controller
