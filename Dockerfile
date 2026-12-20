@@ -7,4 +7,4 @@ COPY requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt
 
 # Fail the build if a required library cannot be imported by Ansible's Python.
-RUN python3 -c "import proxmoxer, requests"
+RUN python3 -c "import proxmoxer, requests, kubernetes, PyYAML"
